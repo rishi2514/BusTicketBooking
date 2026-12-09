@@ -1,6 +1,7 @@
 import mongoose from 'mongoose';
 import { DB_NAME } from '../constants/database.js';
 
+// Connect to MongoDB with async/await and proper error handling
 const connectDB = async () => {
     try {
         const connection = await mongoose.connect(`${process.env.MONGODB_URL}/${DB_NAME}`);
