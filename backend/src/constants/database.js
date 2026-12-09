@@ -1,0 +1,1 @@
+export const DB_NAME = "bus_ticket_booking";
